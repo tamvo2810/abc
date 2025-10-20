@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Thư gửi em yêu 💌 – 20/10</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Nhạc nền -->
+  <audio id="bg-music" loop>
+    <source src="Download (1).mp4" type="audio/mpeg">
+  </audio>
+
+  <!-- Trái tim bay -->
+  <div class="hearts" aria-hidden>
+    <div class="heart" style="left:15%;animation-delay:0s">💖</div>
+    <div class="heart" style="left:45%;animation-delay:0.6s">💕</div>
+    <div class="heart" style="left:75%;animation-delay:1.2s">❤️</div>
+  </div>
+
+  <!-- Màn intro hộp quà -->
+  <div id="intro" class="intro-screen">
+    <svg class="big-heart" viewBox="0 0 200 180">
+      <path
+        d="M100 170 C20 100, 10 40, 60 30 C90 25, 100 60, 100 60 C100 60, 110 25, 140 30 C190 40, 180 100, 100 170 Z"
+        fill="none" stroke="#ff4b7d" stroke-width="4" stroke-linecap="round" stroke-dasharray="800"
+        stroke-dashoffset="800">
+      </path>
+    </svg>
+
+    <h1>💐 Chúc mừng Ngày Phụ Nữ Việt Nam 💐</h1>
+    <p>Gửi đến em yêu – người con gái đặc biệt nhất ❤️</p>
+
+    <!-- Hộp quà -->
+    <div id="gift-box" class="gift-box">🎁</div>
+    <p class="tap-text">Chạm vào hộp quà để mở ra điều bất ngờ 💞</p>
+
+    <!-- Lá thư xuất hiện sau khi click hộp quà -->
+    <div id="envelope" class="envelope hidden">💌</div>
+    <p id="open-text" class="tap-text hidden">Nhấn vào lá thư để đọc nhé 💖</p>
+  </div>
+
+  <!-- Bức thư chính -->
+  <main id="main-content" class="card hidden">
+    <section class="left">
+      <h1>THƯ GỬI EM YÊU❤️</h1>
+      <p class="subtitle">20/10 CỦA EM</p>
+      <div id="letter" class="letter"></div>
+      <div class="controls">
+        <button id="replay">Hiện lại thư</button>
+        <button id="toggle-music">▶️ Phát nhạc</button>
+      </div>
+    </section>
+
+    <aside class="right">
+      <div class="slideshow">
+        <img src="images/2.jpg" class="active">
+        <img src="images/1.jpg">
+        <img src="images/3.jpg">
+        <img src="images/4.jpg">
+        <img src="images/5.jpg">
+        <img src="images/6.jpg">
+        <img src="images/7.jpg">
+      </div>
+      <p class="caption">Từ anh gửi đến em – Yêu em nhiều 🥰</p>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
